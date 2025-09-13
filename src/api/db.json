@@ -1,0 +1,904 @@
+{
+  "leads": [
+    {
+      "id": "1",
+      "name": "Carlos Souza",
+      "company": "MarketPro",
+      "email": "carlos.souza@marketpro.com",
+      "source": "Referral",
+      "score": 61,
+      "status": "In Contact"
+    },
+    {
+      "id": "2",
+      "name": "Fernanda Lima",
+      "company": "WebStart",
+      "email": "fernanda.lima@webstart.com",
+      "source": "Website",
+      "score": 62,
+      "status": "Qualified"
+    },
+    {
+      "id": "3",
+      "name": "João Pereira",
+      "company": "InovaTech",
+      "email": "joão.pereira@inovatech.com",
+      "source": "Event",
+      "score": 63,
+      "status": "Disqualified"
+    },
+    {
+      "id": "4",
+      "name": "Mariana Costa",
+      "company": "SmartBiz",
+      "email": "mariana.costa@smartbiz.com",
+      "source": "LinkedIn",
+      "score": 64,
+      "status": "New"
+    },
+    {
+      "id": "5",
+      "name": "Lucas Almeida",
+      "company": "NextLevel",
+      "email": "lucas.almeida@nextlevel.com",
+      "source": "Referral",
+      "score": 65,
+      "status": "In Contact"
+    },
+    {
+      "id": "6",
+      "name": "Beatriz Santos",
+      "company": "GlobalTech",
+      "email": "beatriz.santos@globaltech.com",
+      "source": "Website",
+      "score": 66,
+      "status": "Qualified"
+    },
+    {
+      "id": "7",
+      "name": "Rafael Gomes",
+      "company": "InovaWeb",
+      "email": "rafael.gomes@inovaweb.com",
+      "source": "Event",
+      "score": 67,
+      "status": "Disqualified"
+    },
+    {
+      "id": "8",
+      "name": "Patrícia Rocha",
+      "company": "StartSmart",
+      "email": "patrícia.rocha@startsmart.com",
+      "source": "LinkedIn",
+      "score": 68,
+      "status": "New"
+    },
+    {
+      "id": "9",
+      "name": "Felipe Martins",
+      "company": "CloudWorks",
+      "email": "felipe.martins@cloudworks.com",
+      "source": "Referral",
+      "score": 69,
+      "status": "In Contact"
+    },
+    {
+      "id": "10",
+      "name": "Juliana Oliveira",
+      "company": "DataPrime",
+      "email": "juliana.oliveira@dataprime.com",
+      "source": "Website",
+      "score": 70,
+      "status": "Qualified"
+    },
+    {
+      "id": "11",
+      "name": "Thiago Fernandes",
+      "company": "FutureSoft",
+      "email": "thiago.fernandes@futuresoft.com",
+      "source": "Event",
+      "score": 71,
+      "status": "Disqualified"
+    },
+    {
+      "id": "12",
+      "name": "Camila Carvalho",
+      "company": "CodeLab",
+      "email": "camila.carvalho@codelab.com",
+      "source": "LinkedIn",
+      "score": 72,
+      "status": "New"
+    },
+    {
+      "id": "13",
+      "name": "Bruno Barbosa",
+      "company": "VisionTech",
+      "email": "bruno.barbosa@visiontech.com",
+      "source": "Referral",
+      "score": 73,
+      "status": "In Contact"
+    },
+    {
+      "id": "14",
+      "name": "Larissa Teixeira",
+      "company": "AppMasters",
+      "email": "larissa.teixeira@appmasters.com",
+      "source": "Website",
+      "score": 74,
+      "status": "Qualified"
+    },
+    {
+      "id": "15",
+      "name": "Gabriel Melo",
+      "company": "CyberLink",
+      "email": "gabriel.melo@cyberlink.com",
+      "source": "Event",
+      "score": 75,
+      "status": "Disqualified"
+    },
+    {
+      "id": "16",
+      "name": "Sofia Ribeiro",
+      "company": "DigitalX",
+      "email": "sofia.ribeiro@digitalx.com",
+      "source": "LinkedIn",
+      "score": 76,
+      "status": "New"
+    },
+    {
+      "id": "17",
+      "name": "Mateus Azevedo",
+      "company": "SoftHouse",
+      "email": "mateus.azevedo@softhouse.com",
+      "source": "Referral",
+      "score": 77,
+      "status": "In Contact"
+    },
+    {
+      "id": "18",
+      "name": "Isabela Nascimento",
+      "company": "NetWorld",
+      "email": "isabela.nascimento@networld.com",
+      "source": "Website",
+      "score": 78,
+      "status": "Qualified"
+    },
+    {
+      "id": "19",
+      "name": "Diego Castro",
+      "company": "LogicHub",
+      "email": "diego.castro@logichub.com",
+      "source": "Event",
+      "score": 79,
+      "status": "Disqualified"
+    },
+    {
+      "id": "20",
+      "name": "Ana Silva",
+      "company": "Tech Solutions",
+      "email": "ana.silva@techsolutions.com",
+      "source": "LinkedIn",
+      "score": 80,
+      "status": "New"
+    },
+    {
+      "id": "21",
+      "name": "Carlos Souza",
+      "company": "MarketPro",
+      "email": "carlos.souza@marketpro.com",
+      "source": "Referral",
+      "score": 81,
+      "status": "In Contact"
+    },
+    {
+      "id": "22",
+      "name": "Fernanda Lima",
+      "company": "WebStart",
+      "email": "fernanda.lima@webstart.com",
+      "source": "Website",
+      "score": 82,
+      "status": "Qualified"
+    },
+    {
+      "id": "23",
+      "name": "João Pereira",
+      "company": "InovaTech",
+      "email": "joão.pereira@inovatech.com",
+      "source": "Event",
+      "score": 83,
+      "status": "Disqualified"
+    },
+    {
+      "id": "24",
+      "name": "Mariana Costa",
+      "company": "SmartBiz",
+      "email": "mariana.costa@smartbiz.com",
+      "source": "LinkedIn",
+      "score": 84,
+      "status": "New"
+    },
+    {
+      "id": "25",
+      "name": "Lucas Almeida",
+      "company": "NextLevel",
+      "email": "lucas.almeida@nextlevel.com",
+      "source": "Referral",
+      "score": 85,
+      "status": "In Contact"
+    },
+    {
+      "id": "26",
+      "name": "Beatriz Santos",
+      "company": "GlobalTech",
+      "email": "beatriz.santos@globaltech.com",
+      "source": "Website",
+      "score": 86,
+      "status": "Qualified"
+    },
+    {
+      "id": "27",
+      "name": "Rafael Gomes",
+      "company": "InovaWeb",
+      "email": "rafael.gomes@inovaweb.com",
+      "source": "Event",
+      "score": 87,
+      "status": "Disqualified"
+    },
+    {
+      "id": "28",
+      "name": "Patrícia Rocha",
+      "company": "StartSmart",
+      "email": "patrícia.rocha@startsmart.com",
+      "source": "LinkedIn",
+      "score": 88,
+      "status": "New"
+    },
+    {
+      "id": "29",
+      "name": "Felipe Martins",
+      "company": "CloudWorks",
+      "email": "felipe.martins@cloudworks.com",
+      "source": "Referral",
+      "score": 89,
+      "status": "In Contact"
+    },
+    {
+      "id": "30",
+      "name": "Juliana Oliveira",
+      "company": "DataPrime",
+      "email": "juliana.oliveira@dataprime.com",
+      "source": "Website",
+      "score": 90,
+      "status": "Qualified"
+    },
+    {
+      "id": "31",
+      "name": "Thiago Fernandes",
+      "company": "FutureSoft",
+      "email": "thiago.fernandes@futuresoft.com",
+      "source": "Event",
+      "score": 91,
+      "status": "Disqualified"
+    },
+    {
+      "id": "32",
+      "name": "Camila Carvalho",
+      "company": "CodeLab",
+      "email": "camila.carvalho@codelab.com",
+      "source": "LinkedIn",
+      "score": 92,
+      "status": "New"
+    },
+    {
+      "id": "33",
+      "name": "Bruno Barbosa",
+      "company": "VisionTech",
+      "email": "bruno.barbosa@visiontech.com",
+      "source": "Referral",
+      "score": 93,
+      "status": "In Contact"
+    },
+    {
+      "id": "34",
+      "name": "Larissa Teixeira",
+      "company": "AppMasters",
+      "email": "larissa.teixeira@appmasters.com",
+      "source": "Website",
+      "score": 94,
+      "status": "Qualified"
+    },
+    {
+      "id": "35",
+      "name": "Gabriel Melo",
+      "company": "CyberLink",
+      "email": "gabriel.melo@cyberlink.com",
+      "source": "Event",
+      "score": 95,
+      "status": "Disqualified"
+    },
+    {
+      "id": "36",
+      "name": "Sofia Ribeiro",
+      "company": "DigitalX",
+      "email": "sofia.ribeiro@digitalx.com",
+      "source": "LinkedIn",
+      "score": 96,
+      "status": "New"
+    },
+    {
+      "id": "37",
+      "name": "Mateus Azevedo",
+      "company": "SoftHouse",
+      "email": "mateus.azevedo@softhouse.com",
+      "source": "Referral",
+      "score": 97,
+      "status": "In Contact"
+    },
+    {
+      "id": "38",
+      "name": "Isabela Nascimento",
+      "company": "NetWorld",
+      "email": "isabela.nascimento@networld.com",
+      "source": "Website",
+      "score": 98,
+      "status": "Qualified"
+    },
+    {
+      "id": "39",
+      "name": "Diego Castro",
+      "company": "LogicHub",
+      "email": "diego.castro@logichub.com",
+      "source": "Event",
+      "score": 99,
+      "status": "Disqualified"
+    },
+    {
+      "id": "40",
+      "name": "Ana Silva",
+      "company": "Tech Solutions",
+      "email": "ana.silva@techsolutions.com",
+      "source": "LinkedIn",
+      "score": 0,
+      "status": "New"
+    },
+    {
+      "id": "41",
+      "name": "Carlos Souza",
+      "company": "MarketPro",
+      "email": "carlos.souza@marketpro.com",
+      "source": "Referral",
+      "score": 1,
+      "status": "In Contact"
+    },
+    {
+      "id": "42",
+      "name": "Fernanda Lima",
+      "company": "WebStart",
+      "email": "fernanda.lima@webstart.com",
+      "source": "Website",
+      "score": 2,
+      "status": "Qualified"
+    },
+    {
+      "id": "43",
+      "name": "João Pereira",
+      "company": "InovaTech",
+      "email": "joão.pereira@inovatech.com",
+      "source": "Event",
+      "score": 3,
+      "status": "Disqualified"
+    },
+    {
+      "id": "44",
+      "name": "Mariana Costa",
+      "company": "SmartBiz",
+      "email": "mariana.costa@smartbiz.com",
+      "source": "LinkedIn",
+      "score": 4,
+      "status": "New"
+    },
+    {
+      "id": "45",
+      "name": "Lucas Almeida",
+      "company": "NextLevel",
+      "email": "lucas.almeida@nextlevel.com",
+      "source": "Referral",
+      "score": 5,
+      "status": "In Contact"
+    },
+    {
+      "id": "46",
+      "name": "Beatriz Santos",
+      "company": "GlobalTech",
+      "email": "beatriz.santos@globaltech.com",
+      "source": "Website",
+      "score": 6,
+      "status": "Qualified"
+    },
+    {
+      "id": "47",
+      "name": "Rafael Gomes",
+      "company": "InovaWeb",
+      "email": "rafael.gomes@inovaweb.com",
+      "source": "Event",
+      "score": 7,
+      "status": "Disqualified"
+    },
+    {
+      "id": "48",
+      "name": "Patrícia Rocha",
+      "company": "StartSmart",
+      "email": "patrícia.rocha@startsmart.com",
+      "source": "LinkedIn",
+      "score": 8,
+      "status": "New"
+    },
+    {
+      "id": "49",
+      "name": "Felipe Martins",
+      "company": "CloudWorks",
+      "email": "felipe.martins@cloudworks.com",
+      "source": "Referral",
+      "score": 9,
+      "status": "In Contact"
+    },
+    {
+      "id": "50",
+      "name": "Juliana Oliveira",
+      "company": "DataPrime",
+      "email": "juliana.oliveira@dataprime.com",
+      "source": "Website",
+      "score": 10,
+      "status": "Qualified"
+    },
+    {
+      "id": "51",
+      "name": "Thiago Fernandes",
+      "company": "FutureSoft",
+      "email": "thiago.fernandes@futuresoft.com",
+      "source": "Event",
+      "score": 11,
+      "status": "Disqualified"
+    },
+    {
+      "id": "52",
+      "name": "Camila Carvalho",
+      "company": "CodeLab",
+      "email": "camila.carvalho@codelab.com",
+      "source": "LinkedIn",
+      "score": 12,
+      "status": "New"
+    },
+    {
+      "id": "53",
+      "name": "Bruno Barbosa",
+      "company": "VisionTech",
+      "email": "bruno.barbosa@visiontech.com",
+      "source": "Referral",
+      "score": 13,
+      "status": "In Contact"
+    },
+    {
+      "id": "54",
+      "name": "Larissa Teixeira",
+      "company": "AppMasters",
+      "email": "larissa.teixeira@appmasters.com",
+      "source": "Website",
+      "score": 14,
+      "status": "Qualified"
+    },
+    {
+      "id": "55",
+      "name": "Gabriel Melo",
+      "company": "CyberLink",
+      "email": "gabriel.melo@cyberlink.com",
+      "source": "Event",
+      "score": 15,
+      "status": "Disqualified"
+    },
+    {
+      "id": "56",
+      "name": "Sofia Ribeiro",
+      "company": "DigitalX",
+      "email": "sofia.ribeiro@digitalx.com",
+      "source": "LinkedIn",
+      "score": 16,
+      "status": "New"
+    },
+    {
+      "id": "57",
+      "name": "Mateus Azevedo",
+      "company": "SoftHouse",
+      "email": "mateus.azevedo@softhouse.com",
+      "source": "Referral",
+      "score": 17,
+      "status": "In Contact"
+    },
+    {
+      "id": "58",
+      "name": "Isabela Nascimento",
+      "company": "NetWorld",
+      "email": "isabela.nascimento@networld.com",
+      "source": "Website",
+      "score": 18,
+      "status": "Qualified"
+    },
+    {
+      "id": "59",
+      "name": "Diego Castro",
+      "company": "LogicHub",
+      "email": "diego.castro@logichub.com",
+      "source": "Event",
+      "score": 19,
+      "status": "Disqualified"
+    },
+    {
+      "id": "60",
+      "name": "Ana Silva",
+      "company": "Tech Solutions",
+      "email": "ana.silva@techsolutions.com",
+      "source": "LinkedIn",
+      "score": 20,
+      "status": "New"
+    },
+    {
+      "id": "61",
+      "name": "Carlos Souza",
+      "company": "MarketPro",
+      "email": "carlos.souza@marketpro.com",
+      "source": "Referral",
+      "score": 21,
+      "status": "In Contact"
+    },
+    {
+      "id": "62",
+      "name": "Fernanda Lima",
+      "company": "WebStart",
+      "email": "fernanda.lima@webstart.com",
+      "source": "Website",
+      "score": 22,
+      "status": "Qualified"
+    },
+    {
+      "id": "63",
+      "name": "João Pereira",
+      "company": "InovaTech",
+      "email": "joão.pereira@inovatech.com",
+      "source": "Event",
+      "score": 23,
+      "status": "Disqualified"
+    },
+    {
+      "id": "64",
+      "name": "Mariana Costa",
+      "company": "SmartBiz",
+      "email": "mariana.costa@smartbiz.com",
+      "source": "LinkedIn",
+      "score": 24,
+      "status": "New"
+    },
+    {
+      "id": "65",
+      "name": "Lucas Almeida",
+      "company": "NextLevel",
+      "email": "lucas.almeida@nextlevel.com",
+      "source": "Referral",
+      "score": 25,
+      "status": "In Contact"
+    },
+    {
+      "id": "66",
+      "name": "Beatriz Santos",
+      "company": "GlobalTech",
+      "email": "beatriz.santos@globaltech.com",
+      "source": "Website",
+      "score": 26,
+      "status": "Qualified"
+    },
+    {
+      "id": "67",
+      "name": "Rafael Gomes",
+      "company": "InovaWeb",
+      "email": "rafael.gomes@inovaweb.com",
+      "source": "Event",
+      "score": 27,
+      "status": "Disqualified"
+    },
+    {
+      "id": "68",
+      "name": "Patrícia Rocha",
+      "company": "StartSmart",
+      "email": "patrícia.rocha@startsmart.com",
+      "source": "LinkedIn",
+      "score": 28,
+      "status": "New"
+    },
+    {
+      "id": "69",
+      "name": "Felipe Martins",
+      "company": "CloudWorks",
+      "email": "felipe.martins@cloudworks.com",
+      "source": "Referral",
+      "score": 29,
+      "status": "In Contact"
+    },
+    {
+      "id": "70",
+      "name": "Juliana Oliveira",
+      "company": "DataPrime",
+      "email": "juliana.oliveira@dataprime.com",
+      "source": "Website",
+      "score": 30,
+      "status": "Qualified"
+    },
+    {
+      "id": "71",
+      "name": "Thiago Fernandes",
+      "company": "FutureSoft",
+      "email": "thiago.fernandes@futuresoft.com",
+      "source": "Event",
+      "score": 31,
+      "status": "Disqualified"
+    },
+    {
+      "id": "72",
+      "name": "Camila Carvalho",
+      "company": "CodeLab",
+      "email": "camila.carvalho@codelab.com",
+      "source": "LinkedIn",
+      "score": 32,
+      "status": "New"
+    },
+    {
+      "id": "73",
+      "name": "Bruno Barbosa",
+      "company": "VisionTech",
+      "email": "bruno.barbosa@visiontech.com",
+      "source": "Referral",
+      "score": 33,
+      "status": "In Contact"
+    },
+    {
+      "id": "74",
+      "name": "Larissa Teixeira",
+      "company": "AppMasters",
+      "email": "larissa.teixeira@appmasters.com",
+      "source": "Website",
+      "score": 34,
+      "status": "Qualified"
+    },
+    {
+      "id": "75",
+      "name": "Gabriel Melo",
+      "company": "CyberLink",
+      "email": "gabriel.melo@cyberlink.com",
+      "source": "Event",
+      "score": 35,
+      "status": "Disqualified"
+    },
+    {
+      "id": "76",
+      "name": "Sofia Ribeiro",
+      "company": "DigitalX",
+      "email": "sofia.ribeiro@digitalx.com",
+      "source": "LinkedIn",
+      "score": 36,
+      "status": "New"
+    },
+    {
+      "id": "77",
+      "name": "Mateus Azevedo",
+      "company": "SoftHouse",
+      "email": "mateus.azevedo@softhouse.com",
+      "source": "Referral",
+      "score": 37,
+      "status": "In Contact"
+    },
+    {
+      "id": "78",
+      "name": "Isabela Nascimento",
+      "company": "NetWorld",
+      "email": "isabela.nascimento@networld.com",
+      "source": "Website",
+      "score": 38,
+      "status": "Qualified"
+    },
+    {
+      "id": "79",
+      "name": "Diego Castro",
+      "company": "LogicHub",
+      "email": "diego.castro@logichub.com",
+      "source": "Event",
+      "score": 39,
+      "status": "Disqualified"
+    },
+    {
+      "id": "80",
+      "name": "Ana Silva",
+      "company": "Tech Solutions",
+      "email": "ana.silva@techsolutions.com",
+      "source": "LinkedIn",
+      "score": 40,
+      "status": "New"
+    },
+    {
+      "id": "81",
+      "name": "Carlos Souza",
+      "company": "MarketPro",
+      "email": "carlos.souza@marketpro.com",
+      "source": "Referral",
+      "score": 41,
+      "status": "In Contact"
+    },
+    {
+      "id": "82",
+      "name": "Fernanda Lima",
+      "company": "WebStart",
+      "email": "fernanda.lima@webstart.com",
+      "source": "Website",
+      "score": 42,
+      "status": "Qualified"
+    },
+    {
+      "id": "83",
+      "name": "João Pereira",
+      "company": "InovaTech",
+      "email": "joão.pereira@inovatech.com",
+      "source": "Event",
+      "score": 43,
+      "status": "Disqualified"
+    },
+    {
+      "id": "84",
+      "name": "Mariana Costa",
+      "company": "SmartBiz",
+      "email": "mariana.costa@smartbiz.com",
+      "source": "LinkedIn",
+      "score": 44,
+      "status": "New"
+    },
+    {
+      "id": "85",
+      "name": "Lucas Almeida",
+      "company": "NextLevel",
+      "email": "lucas.almeida@nextlevel.com",
+      "source": "Referral",
+      "score": 45,
+      "status": "In Contact"
+    },
+    {
+      "id": "86",
+      "name": "Beatriz Santos",
+      "company": "GlobalTech",
+      "email": "beatriz.santos@globaltech.com",
+      "source": "Website",
+      "score": 46,
+      "status": "Qualified"
+    },
+    {
+      "id": "87",
+      "name": "Rafael Gomes",
+      "company": "InovaWeb",
+      "email": "rafael.gomes@inovaweb.com",
+      "source": "Event",
+      "score": 47,
+      "status": "Disqualified"
+    },
+    {
+      "id": "88",
+      "name": "Patrícia Rocha",
+      "company": "StartSmart",
+      "email": "patrícia.rocha@startsmart.com",
+      "source": "LinkedIn",
+      "score": 48,
+      "status": "New"
+    },
+    {
+      "id": "89",
+      "name": "Felipe Martins",
+      "company": "CloudWorks",
+      "email": "felipe.martins@cloudworks.com",
+      "source": "Referral",
+      "score": 49,
+      "status": "In Contact"
+    },
+    {
+      "id": "90",
+      "name": "Juliana Oliveira",
+      "company": "DataPrime",
+      "email": "juliana.oliveira@dataprime.com",
+      "source": "Website",
+      "score": 50,
+      "status": "Qualified"
+    },
+    {
+      "id": "91",
+      "name": "Thiago Fernandes",
+      "company": "FutureSoft",
+      "email": "thiago.fernandes@futuresoft.com",
+      "source": "Event",
+      "score": 51,
+      "status": "Disqualified"
+    },
+    {
+      "id": "92",
+      "name": "Camila Carvalho",
+      "company": "CodeLab",
+      "email": "camila.carvalho@codelab.com",
+      "source": "LinkedIn",
+      "score": 52,
+      "status": "New"
+    },
+    {
+      "id": "93",
+      "name": "Bruno Barbosa",
+      "company": "VisionTech",
+      "email": "bruno.barbosa@visiontech.com",
+      "source": "Referral",
+      "score": 53,
+      "status": "In Contact"
+    },
+    {
+      "id": "94",
+      "name": "Larissa Teixeira",
+      "company": "AppMasters",
+      "email": "larissa.teixeira@appmasters.com",
+      "source": "Website",
+      "score": 54,
+      "status": "Qualified"
+    },
+    {
+      "id": "95",
+      "name": "Gabriel Melo",
+      "company": "CyberLink",
+      "email": "gabriel.melo@cyberlink.com",
+      "source": "Event",
+      "score": 55,
+      "status": "Disqualified"
+    },
+    {
+      "id": "96",
+      "name": "Sofia Ribeiro",
+      "company": "DigitalX",
+      "email": "sofia.ribeiro@digitalx.com",
+      "source": "LinkedIn",
+      "score": 56,
+      "status": "New"
+    },
+    {
+      "id": "97",
+      "name": "Mateus Azevedo",
+      "company": "SoftHouse",
+      "email": "mateus.azevedo@softhouse.com",
+      "source": "Referral",
+      "score": 57,
+      "status": "In Contact"
+    },
+    {
+      "id": "98",
+      "name": "Isabela Nascimento",
+      "company": "NetWorld",
+      "email": "isabela.nascimento@networld.com",
+      "source": "Website",
+      "score": 58,
+      "status": "Qualified"
+    },
+    {
+      "id": "99",
+      "name": "Diego Castro",
+      "company": "LogicHub",
+      "email": "diego.castro@logichub.com",
+      "source": "Event",
+      "score": 59,
+      "status": "Disqualified"
+    },
+    {
+      "id": "100",
+      "name": "Ana Silva",
+      "company": "Tech Solutions",
+      "email": "ana.silva@techsolutions.com",
+      "source": "LinkedIn",
+      "score": 60,
+      "status": "New"
+    }
+  ]
+}
